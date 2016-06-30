@@ -6,9 +6,7 @@
 
 ### Getting Started:
 
-1. Pull the latest master
-2. Checkout a new feature branch
-3. `npm install`
+Check out the [contributors](../../blob/master/contributors.md) file for installation instructions
 
 ### Working
 
